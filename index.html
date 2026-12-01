@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WheelsDocs | Your vehicle papers, sorted by DOC</title>
-<meta name="description" content="Snap a photo of your RC, insurance or PUC. DOC the French Bulldog reads it, saves it and reminds you before anything expires. Coming soon to the App Store and Google Play.">
+<meta name="description" content="Snap a photo of your RC, insurance or PUC. DOC the French Bulldog reads it, saves it and reminds you before anything expires. Launching 15 December 2026 on the App Store. Android follows.">
 <meta property="og:title" content="WheelsDocs | Your vehicle papers, sorted by DOC">
 <meta property="og:description" content="Snap it. DOC reads it. Never miss an expiry again.">
 <meta property="og:image" content="https://wheelsdocs.in/img/icon-512.png"><meta property="og:url" content="https://wheelsdocs.in/"><meta property="og:type" content="website">
@@ -14,7 +14,7 @@
 <main class="wide">
 <section class="hero2">
 <div>
-<span class="pill">🚀 Coming soon to iPhone and Android</span>
+<span class="pill">🚀 Launching 15 December on the App Store</span>
 <h1>Your vehicle papers, <em>sorted by a dog.</em></h1>
 <p class="tag">Snap your RC, insurance, PUC, fitness, permit or tax receipt. DOC, your French Bulldog buddy, reads it, saves it and reminds you before anything expires.</p>
 <a class="btn" href="#get">Get 25% off at launch</a><a class="btn alt" href="#how">See how it works</a>
@@ -69,12 +69,18 @@
 <footer class="wide"><a href="./">Home</a><a href="privacy/">Privacy Policy</a><a href="terms/">Terms of Service</a><a href="support/">Support</a><a href="delete-account/">Delete account</a>
 <p>© 2026 WheelsDocs. Made in India. Contact: <a href="mailto:wheelsdocs2026@gmail.com">wheelsdocs2026@gmail.com</a></p></footer>
 <div class="pop" id="pop"><div class="popcard"><img src="img/doc-reading.webp" alt=""><h3 class="poph"></h3><p class="popp"></p><a class="btn popb" href="#"></a><a class="popx" href="#">Maybe later</a></div></div>
+<div class="pop" id="launch"><div class="popcard"><img src="img/doc-thumbs.webp" alt=""><h3>LIVE ON 15 DECEMBER</h3><p>WheelsDocs launches on the App Store on Subrahmanya Shashti, Tuesday 15 December 2026, in Kannada and English. Join the Early Bird list today for 25% off paid plans at launch. No payment now.</p><a class="btn" id="launchgo" href="#get">Join the Early Bird list</a><a class="popx" id="launchx" href="#">Maybe later</a></div></div>
 <script>
 var T={1:["You're on the list, buddy!","DOC will bark the moment WheelsDocs is live.","Pawsome"],2:["MISSION ACCEPTED","Launch alert armed. DOC will ping you when the city opens.","Let's ride"],3:["BOOM! YOU'RE IN!","DOC will shout when WheelsDocs lands.","Wow, okay!"],4:["You're on the early list","We'll send one message on launch day. Nothing else.","Got it"],5:["Horn OK Please!","DOC will honk when WheelsDocs hits the road.","Chalo!"]};
 var q=new URLSearchParams(location.search),t=q.get('theme')||2;document.body.className='t'+t;
 document.querySelector('.poph').textContent=T[t][0];document.querySelector('.popp').textContent=T[t][1];document.querySelector('.popb').textContent=T[t][2];
 var P=document.getElementById('pop');if(q.get('pop'))P.classList.add('on');
 document.querySelectorAll('.popb,.popx').forEach(function(a){a.onclick=function(e){e.preventDefault();P.classList.remove('on')}});
+var L=document.getElementById('launch'),seen=0;try{seen=sessionStorage.getItem('wdLaunch')}catch(e){}
+if(!seen&&!q.get('pop'))setTimeout(function(){L.classList.add('on')},1200);
+function closeL(){L.classList.remove('on');try{sessionStorage.setItem('wdLaunch','1')}catch(e){}}
+document.getElementById('launchx').onclick=function(e){e.preventDefault();closeL()};document.getElementById('launchgo').onclick=closeL;
+L.onclick=function(e){if(e.target===L)closeL()};
 var n=document.querySelector('.cta .btn');if(n)n.addEventListener('click',function(){setTimeout(function(){P.classList.add('on')},600)});
 </script>
 </body></html>
