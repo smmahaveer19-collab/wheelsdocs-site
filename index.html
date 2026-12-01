@@ -85,6 +85,12 @@ document.title=l=='kn'?'WheelsDocs | ನಿಮ್ಮ ಗಾಡಿ ದಾಖಲ�
 [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.classList.toggle('on',b.dataset.l==l)});try{localStorage.setItem('wdLang',l)}catch(e){}}
 [].forEach.call(document.querySelectorAll('.lang button'),function(b){b.onclick=function(){setLang(b.dataset.l)}});
 var l0=q.get('lang');if(!l0){try{l0=localStorage.getItem('wdLang')}catch(e){}}setLang(l0=='en'?'en':'kn');
+var ML=[].slice.call(document.querySelectorAll('a[href^="mailto:wheelsdocs2026@gmail.com?"]'));
+var MSG={en:["Early Bird: 25% off WheelsDocs","Hi DOC, please add me to the Early Bird list and tell me when WheelsDocs is live.\n\nMy name: \nMy phone is (iPhone / Android): \nNumber of vehicles: "],kn:["Early Bird (ಮುಂಚೆ ಬಂದವರಿಗೆ): WheelsDocs 25% ರಿಯಾಯಿತಿ","ನಮಸ್ಕಾರ DOC, ನನ್ನ ಹೆಸರನ್ನು ಮುಂಚೆ ಬಂದವರ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ. WheelsDocs ಬಿಡುಗಡೆ ಆದಾಗ ನನಗೆ ತಿಳಿಸಿ.\n\nನನ್ನ ಹೆಸರು: \nನನ್ನ ಫೋನ್ (iPhone / Android): \nವಾಹನಗಳ ಸಂಖ್ಯೆ: "]};
+var POP2={en:["One more step, buddy!","Your email app has opened with a ready message. Press Send in it, and you are on the list.","OK"],kn:["ಇನ್ನೊಂದೇ ಹೆಜ್ಜೆ, buddy!","ನಿಮ್ಮ ಇಮೇಲ್ ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಿದ್ಧ ಸಂದೇಶ ತೆರೆದಿದೆ. ಅಲ್ಲಿ ಕಳುಹಿಸಿ (Send) ಒತ್ತಿ, ಆಗ ನಿಮ್ಮ ಹೆಸರು ಪಟ್ಟಿಗೆ ಸೇರುತ್ತದೆ.","ಸರಿ"]};
+var _sl=setLang;setLang=function(l){_sl(l);var m=MSG[l];ML.forEach(function(a){a.href='mailto:wheelsdocs2026@gmail.com?subject='+encodeURIComponent(m[0])+'&body='+encodeURIComponent(m[1])});var pp=POP2[l];document.querySelector('.poph').textContent=pp[0];document.querySelector('.popp').textContent=pp[1];document.querySelector('.popb').textContent=pp[2]};
+[].forEach.call(document.querySelectorAll('.lang button'),function(b){b.onclick=function(){setLang(b.dataset.l)}});
+setLang(document.documentElement.lang=='en'?'en':'kn');
 var P=document.getElementById('pop');if(q.get('pop'))P.classList.add('on');
 document.querySelectorAll('.popb,.popx').forEach(function(a){a.onclick=function(e){e.preventDefault();P.classList.remove('on')}});
 var L=document.getElementById('launch'),seen=0;try{seen=sessionStorage.getItem('wdLaunch')}catch(e){}
