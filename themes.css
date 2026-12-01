@@ -68,3 +68,4 @@
 body.kn,body.kn h1,body.kn h2,body.kn h3,body.kn .btn,body.kn .pill,body.kn .card b,body.kn .step b,body.kn nav a,body.kn .bubble{font-family:"Baloo Tamma 2",Outfit,sans-serif!important;font-style:normal!important;text-transform:none!important;letter-spacing:0!important}
 body.kn h1{line-height:1.25}body.kn h2{line-height:1.3}
 nav a{white-space:nowrap;display:inline-block}
+[hidden]{display:none!important}
