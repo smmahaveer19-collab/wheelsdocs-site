@@ -59,3 +59,17 @@ h1,h2,h3,.logo,.btn{font-family:"Fredoka",-apple-system,"Segoe UI",Roboto,sans-s
 h2.big{font-size:32px;text-align:center;margin-top:52px}
 p.center{text-align:center;color:var(--muted);margin-top:-6px}
 @media (max-width:720px){.hero2{grid-template-columns:1fr}.hero2 h1{font-size:38px}.heroart{order:-1}.heroart img{width:240px}.steps{grid-template-columns:1fr}.cast{grid-template-columns:repeat(2,1fr)}.cta{grid-template-columns:1fr;text-align:center}.cta img{margin:0 auto}}
+
+.ebform{display:grid;gap:10px;max-width:440px;margin:6px 0 4px}
+.ebform label{display:grid;gap:4px;font-weight:600}
+.ebform input[type=email],.ebform input[name=name]{font:inherit;font-size:17px;padding:12px 14px;border-radius:14px;border:0;color:#1d1b26;width:100%;box-sizing:border-box}
+.ebphone{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-weight:600}
+.ebphone label{display:inline-flex;gap:6px;align-items:center;font-weight:500}
+.ebphone input{width:20px;height:20px}
+.ebform .btn{justify-self:start;border:0;cursor:pointer}
+.ebform .btn[disabled]{opacity:.7}
+.eberr{background:#fff1f1;color:#a3122a;border-radius:12px;padding:8px 12px;margin:0;font-weight:600}
+.ebok{background:rgba(255,255,255,.16);border-radius:16px;padding:14px 16px;display:grid;gap:4px;max-width:440px}
+.ebok b{font-size:20px}
+.ebalt{margin-top:8px}
+@media (max-width:720px){.ebform,.ebok{margin-left:auto;margin-right:auto;text-align:left}.ebform .btn{justify-self:stretch}}
