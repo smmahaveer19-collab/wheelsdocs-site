@@ -114,19 +114,19 @@ var F=document.getElementById('ebform'),OK=document.getElementById('ebok'),ER=do
 function lang(){return document.documentElement.lang=='en'?'en':'kn'}
 function tr(){var x=lang();[].forEach.call(document.querySelectorAll('#get [data-kn]'),function(e){if(!e.hasAttribute('data-en'))e.setAttribute('data-en',e.textContent);e.textContent=x=='kn'?e.getAttribute('data-kn'):e.getAttribute('data-en')})}
 var _s=setLang;setLang=function(l){_s(l);tr()};[].forEach.call(document.querySelectorAll('.lang button'),function(b){b.onclick=function(){setLang(b.dataset.l)}});tr();
-var M={kn:{name:'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ಬರೆಯಿರಿ.',email:'ದಯವಿಟ್ಟು ಸರಿಯಾದ ಇಮೇಲ್ ಬರೆಯಿರಿ.',phone:'ದಯವಿಟ್ಟು iPhone ಅಥವಾ Android ಆರಿಸಿ.',fail:'ಕ್ಷಮಿಸಿ, ಈಗ ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಕೆಳಗಿನ ಇಮೇಲ್‌ಗೆ ಬರೆಯಿರಿ.',wait:'ಕಳುಹಿಸುತ್ತಿದ್ದೇವೆ…'},
-en:{name:'Please write your name.',email:'Please write a correct email.',phone:'Please choose iPhone or Android.',fail:'Sorry, we could not send it right now. Please try again in a little while, or email us below.',wait:'Sending…'}};
+var M={kn:{name:'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ಬರೆಯಿರಿ.',email:'ದಯವಿಟ್ಟು ಸರಿಯಾದ ಇಮೇಲ್ ಬರೆಯಿರಿ.',phone:'ದಯವಿಟ್ಟು iPhone ಅಥವಾ Android ಆರಿಸಿ.',fail:'ಕ್ಷಮಿಸಿ, ಈಗ ಕಳುಹಿಸಲು ಆಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ, ಅಥವಾ ಕೆಳಗಿನ ಇಮೇಲ್‌ಗೆ ಬರೆಯಿರಿ.',wait:'ಕಳುಹಿಸುತ್ತಿದ್ದೇವೆ…',slow:'ಇದು ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇಮೇಲ್ ನೋಡಿ: ನಮ್ಮಿಂದ ಇಮೇಲ್ ಬಂದಿದ್ದರೆ ನಿಮ್ಮ ನೋಂದಣಿ ಆಗಿದೆ. ಬರದಿದ್ದರೆ ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.'},
+en:{name:'Please write your name.',email:'Please write a correct email.',phone:'Please choose iPhone or Android.',fail:'Sorry, we could not send it right now. Please try again in a little while, or email us below.',wait:'Sending…',slow:'This is taking longer than usual. Please check your email: if you got our email, you are registered. If not, please try again in a little while.'}};
 var AUTO="ನಮಸ್ಕಾರ! ನಾನು DOC 🐶\nWheelsDocs ಮುಂಚೆ ಬಂದವರಿಗೆ ಪಟ್ಟಿಯಲ್ಲಿ ನಿಮ್ಮ ಹೆಸರು ಯಶಸ್ವಿಯಾಗಿ ನೋಂದಾಯಿಸಲಾಗಿದೆ. 🎉\n• WheelsDocs ಡಿಸೆಂಬರ್ 15 ರಂದು ಸಂಜೆ 4:20 ಕ್ಕೆ ಬಿಡುಗಡೆ. ಮೊದಲು iPhone ನಲ್ಲಿ, Android ಶೀಘ್ರದಲ್ಲೇ.\n• ಡಿಸೆಂಬರ್ 15 ರ ಮೊದಲು ನೋಂದಾಯಿಸಿದವರಿಗೆ: ಹಣ ಪಾವತಿಸುವ ಯೋಜನೆಗಳು ಶುರುವಾದಾಗ ಎಲ್ಲಾ ಯೋಜನೆಗಳ ಮೇಲೆ ಶೇಕಡಾ 25 ರಿಯಾಯಿತಿ.\n• ಬಿಡುಗಡೆಯ ದಿನ ಇದೇ ಇಮೇಲ್‌ಗೆ ಆ್ಯಪ್ ಲಿಂಕ್ ಕಳುಹಿಸುತ್ತೇವೆ. ರಿಯಾಯಿತಿಗಾಗಿ ಆ್ಯಪ್‌ನಲ್ಲಿ ಇದೇ ಇಮೇಲ್‌ನಿಂದ ಲಾಗಿನ್ ಮಾಡಿ.\n• ನಿಮ್ಮ ಗೆಳೆಯರನ್ನೂ ಕರೆಯಿರಿ! ಈ ಲಿಂಕ್ ಅವರಿಗೆ ಕಳುಹಿಸಿ: wheelsdocs.in\nDOC ಮತ್ತು WheelsDocs ತಂಡ\n\n----------\n\nHello! I'm DOC 🐶\nYou're registered on the WheelsDocs Early Bird list. 🎉\n• WheelsDocs launches on 15 December at 4:20 PM. iPhone first, Android coming soon.\n• Registered before 15 December? You get 25% off all packages when paid plans open.\n• On launch day we'll send the app link to this same email. Sign in to the app with this email to get your discount.\n• Invite your friends! Send them this link: wheelsdocs.in\nDOC and the WheelsDocs team";
 function err(t){ER.textContent=t;ER.hidden=false}
 F.addEventListener('submit',function(e){e.preventDefault();var m=M[lang()];ER.hidden=true;
 var n=F.name.value.trim(),em=F.email.value.trim(),ph=(F.querySelector('input[name=phone]:checked')||{}).value;
 if(!n)return err(m.name);if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em))return err(m.email);if(!ph)return err(m.phone);
 var B=F.querySelector('button'),bt=B.textContent;B.disabled=true;B.textContent=m.wait;
-var AC=window.AbortController?new AbortController():null,TO=setTimeout(function(){if(AC)AC.abort()},25000);
+var AC=window.AbortController?new AbortController():null,SLOW=false,TO=setTimeout(function(){SLOW=true;if(AC)AC.abort()},90000);
 fetch('https://formsubmit.co/ajax/wheelsdocs2026@gmail.com',{method:'POST',signal:AC?AC.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},
 body:JSON.stringify({name:n,email:em,phone:ph,language:lang()=='kn'?'Kannada':'English',registered_at:new Date().toISOString(),_subject:'Early Bird registration: '+n,_template:'table',_captcha:'false',_autoresponse:AUTO})})
 .then(function(r){return r.json()}).then(function(d){if(d&&(d.success===true||d.success==='true')){F.hidden=true;OK.hidden=false}else{throw 0}})
-.catch(function(){err(m.fail)}).then(function(){clearTimeout(TO);B.disabled=false;B.textContent=bt})});
+.catch(function(){err(SLOW?m.slow:m.fail)}).then(function(){clearTimeout(TO);B.disabled=false;B.textContent=bt})});
 })();
 </script>
 </body></html>
