@@ -122,10 +122,11 @@ F.addEventListener('submit',function(e){e.preventDefault();var m=M[lang()];ER.hi
 var n=F.name.value.trim(),em=F.email.value.trim(),ph=(F.querySelector('input[name=phone]:checked')||{}).value;
 if(!n)return err(m.name);if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em))return err(m.email);if(!ph)return err(m.phone);
 var B=F.querySelector('button'),bt=B.textContent;B.disabled=true;B.textContent=m.wait;
-fetch('https://formsubmit.co/ajax/wheelsdocs2026@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+var AC=window.AbortController?new AbortController():null,TO=setTimeout(function(){if(AC)AC.abort()},25000);
+fetch('https://formsubmit.co/ajax/wheelsdocs2026@gmail.com',{method:'POST',signal:AC?AC.signal:undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},
 body:JSON.stringify({name:n,email:em,phone:ph,language:lang()=='kn'?'Kannada':'English',registered_at:new Date().toISOString(),_subject:'Early Bird registration: '+n,_template:'table',_captcha:'false',_autoresponse:AUTO})})
 .then(function(r){return r.json()}).then(function(d){if(d&&(d.success===true||d.success==='true')){F.hidden=true;OK.hidden=false}else{throw 0}})
-.catch(function(){err(m.fail)}).then(function(){B.disabled=false;B.textContent=bt})});
+.catch(function(){err(m.fail)}).then(function(){clearTimeout(TO);B.disabled=false;B.textContent=bt})});
 })();
 </script>
 </body></html>
