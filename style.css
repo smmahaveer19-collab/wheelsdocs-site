@@ -73,3 +73,5 @@ p.center{text-align:center;color:var(--muted);margin-top:-6px}
 .ebok b{font-size:20px}
 .ebalt{margin-top:8px}
 @media (max-width:720px){.ebform,.ebok{margin-left:auto;margin-right:auto;text-align:left}.ebform .btn{justify-self:stretch}}
+
+.soon{margin:10px 0 2px}.soon span{display:inline-block;border:1.5px dashed var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;opacity:.85}
